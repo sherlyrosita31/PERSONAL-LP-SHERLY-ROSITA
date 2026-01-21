@@ -1,0 +1,530 @@
+<!DOCTYPE html>s
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sherly Rosita Ningtyas - Personal Branding</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .font-serif-italic {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+        }
+        .font-signature {
+            font-family: 'Great Vibes', cursive;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        /* Background Colorful Gradasi */
+        .bg-colorful-gradient {
+            background: linear-gradient(-45deg, #fce7f3, #e0f2fe, #ede9fe, #dcfce7, #fef3c7, #f3e8ff);
+            background-size: 400% 400%;
+            animation: gradientMove 12s ease infinite;
+        }
+        @keyframes gradientMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        /* Bingkai Foto Ornamen */
+        .photo-frame-container {
+            position: relative;
+            padding: 40px;
+        }
+        .main-photo-blob {
+            width: 320px;
+            height: 400px;
+            background: #fff;
+            border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+            overflow: hidden;
+            border: 8px solid white;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+            z-index: 2;
+            position: relative;
+        }
+        .ornament-svg {
+            position: absolute;
+            z-index: 1;
+            pointer-events: none;
+        }
+        .ornament-1 { top: -10px; left: -10px; width: 120px; transform: rotate(-15deg); }
+        .ornament-2 { bottom: -10px; right: -10px; width: 120px; transform: rotate(165deg); }
+
+        .text-justify {
+            text-align: justify;
+        }
+        .photo-placeholder {
+            background: rgba(255, 255, 255, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px dashed #f472b6;
+            min-height: 200px;
+            border-radius: 1.5rem;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(4px);
+        }
+        .photo-placeholder:hover {
+            border-style: solid;
+            background: rgba(255, 255, 255, 0.6);
+            transform: scale(1.02);
+        }
+        .photo-placeholder img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block; 
+        }
+        .personal-data-value {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            background: linear-gradient(to right, #1f2937, #4b5563);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .family-list-item {
+            position: relative;
+            padding-left: 1.5rem;
+        }
+        .family-list-item::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: #f472b6;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body class="bg-colorful-gradient text-gray-800 relative overflow-x-hidden">
+
+    <!-- Latar Belakang Ornamen Efek Cahaya -->
+    <div class="fixed inset-0 pointer-events-none -z-10">
+        <div class="absolute top-[10%] right-[10%] w-[500px] h-[500px] bg-pink-300/20 blur-[120px] rounded-full"></div>
+        <div class="absolute bottom-[10%] left-[5%] w-[400px] h-[400px] bg-blue-300/20 blur-[120px] rounded-full"></div>
+        <div class="absolute top-[40%] left-[30%] w-[300px] h-[300px] bg-purple-300/15 blur-[100px] rounded-full"></div>
+    </div>
+
+    <!-- Navigasi -->
+    <nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 w-[95%] max-w-2xl">
+        <div class="glass rounded-full px-6 py-3 flex justify-between items-center shadow-lg">
+            <span class="font-serif-italic font-bold text-xl tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-pink-600 to-indigo-600">
+                SRN.
+            </span>
+            <div class="flex gap-4 md:gap-6 text-xs md:text-sm font-medium">
+                <a href="#home" class="hover:text-pink-600 transition-colors">Beranda</a>
+                <a href="#about" class="hover:text-pink-600 transition-colors">Profil</a>
+                <a href="#family" class="hover:text-pink-600 transition-colors">Keluarga</a>
+                <a href="#education" class="hover:text-pink-600 transition-colors">Edukasi</a>
+                <a href="#achievements" class="hover:text-pink-600 transition-colors">Prestasi</a>
+                <a href="#hobbies" class="hover:text-pink-600 transition-colors">Favorit</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Konten Utama -->
+    <main class="pt-32 pb-20 px-4 md:px-8 max-w-6xl mx-auto">
+        
+        <!-- Bagian Hero -->
+        <section id="home" class="flex flex-col items-center justify-center gap-12 mb-32 min-h-[85vh] text-center">
+            <div class="photo-frame-container animate-float">
+                <svg class="ornament-svg ornament-1" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M50 10C50 10 45 30 20 30C20 30 40 35 40 60C40 60 45 40 70 40C70 40 55 35 50 10Z" fill="#F472B6" fill-opacity="0.3"/>
+                    <circle cx="45" cy="35" r="5" fill="#F472B6" fill-opacity="0.5"/>
+                    <path d="M30 15C35 25 25 35 15 30" stroke="#F472B6" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+
+                <div class="main-photo-blob">
+                    <img 
+                        src="https://i.ibb.co.com/4RX2fkjZ/foto-identitas.jpg" alt="foto-identitas" 
+                        alt="Foto Sherly Rosita Ningtyas"
+                        class="w-full h-full object-cover"
+                    >
+                </div>
+
+                <svg class="ornament-svg ornament-2" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M50 10C50 10 45 30 20 30C20 30 40 35 40 60C40 60 45 40 70 40C70 40 55 35 50 10Z" fill="#6366F1" fill-opacity="0.2"/>
+                    <circle cx="55" cy="45" r="8" fill="#F472B6" fill-opacity="0.4"/>
+                </svg>
+            </div>
+
+            <div class="max-w-4xl">
+                <div class="mb-4">
+                    <p class="text-pink-600 font-serif-italic text-2xl italic">"Dibalik sebuah nama, tersimpan ambisi besar untuk perubahan..."</p>
+                </div>
+                
+                <h1 class="text-5xl md:text-8xl font-serif-italic mb-8 leading-tight">
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-pink-600 via-indigo-600 to-blue-700">
+                        Sherly Rosita Ningtyas
+                    </span>
+                </h1>
+                
+                <div class="w-full border-y border-white/30 py-6 mt-4">
+                    <p class="text-2xl md:text-3xl font-signature text-gray-800 tracking-wide">
+                        Pemimpin masa depan yang strategist, visioner, dan profesional dengan dedikasi tinggi untuk kemajuan bangsa.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Profil -->
+        <section id="about" class="mt-40 mb-20">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-serif-italic mb-4">Profil Personal</h2>
+                <div class="w-24 h-1.5 bg-gradient-to-r from-pink-400 to-blue-400 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="glass p-8 md:p-12 rounded-[3rem] shadow-2xl border-t-8 border-pink-500 max-w-5xl mx-auto text-left">
+                <h3 class="text-2xl font-black uppercase tracking-[0.4em] text-pink-700 mb-12 border-b border-pink-200 pb-3">Identitas Diri</h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-y-10 gap-x-16">
+                    <div class="relative group">
+                        <span class="text-[15px] text-pink-500 font-bold uppercase block tracking-widest mb-1">Nama Lengkap</span>
+                        <span class="text-3xl personal-data-value block">Sherly Rosita Ningtyas</span>
+                    </div>
+                    <div class="relative group">
+                        <span class="text-[15px] text-pink-500 font-bold uppercase block tracking-widest mb-1">Tempat, Tanggal Lahir</span>
+                        <span class="text-3xl personal-data-value block">Magetan, 02 Septeber 2007</span>
+                    </div>
+                    <div class="relative group">
+                        <span class="text-[15px] text-pink-500 font-bold uppercase block tracking-widest mb-1">Tinggi Badan & Zodiak</span>
+                        <span class="text-3xl personal-data-value block">160 cm — Leo 🦁</span>
+                    </div>
+                    <div class="relative group md:col-span-2">
+                        <span class="text-[15px] text-pink-500 font-bold uppercase block tracking-widest mb-1">Domisili</span>
+                        <span class="text-2xl personal-data-value block">Desa Mangunrejo, RT. 12, RW. 04, Kec. Kawedanan, Kab. Magetan</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Data Keluarga -->
+        <section id="family" class="mb-28">
+            <div class="glass p-8 md:p-12 rounded-[3rem] shadow-2xl border-t-10 border-blue-500 max-w-5xl mx-auto text-left">
+                <h3 class="text-2xl font-black uppercase tracking-[0.4em] text-blue-700 mb-12 border-b border-blue-200 pb-3">Data Keluarga</h3>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+                    <div class="space-y-4">
+                        <div>
+                            <span class="text-[23px] text-blue-500 font-bold uppercase block tracking-widest mb-5">Ayah</span>
+                            <span class="text-4xl personal-data-value block">Rebo Santosa</span>
+                        </div>
+                        <div>
+                            <span class="text-[23px] text-blue-500 font-bold uppercase block tracking-widest mb-5">Ibu</span>
+                            <span class="text-4xl personal-data-value block">Endang Purwani</span>
+                        </div>
+                        <div>
+                            <span class="text-[23px] text-blue-500 font-bold uppercase block tracking-widest mb-5">Saudara (5 Bersaudara)</span>
+                            <div class="mt-2 space-y-2 text-lg text-gray-800 italic">
+                                <p class="family-list-item">Ghisella Selfie Oktia Fitri</p>
+                                <p class="family-list-item">Riszky Dewi Eritasari</p>
+                                <p class="family-list-item">Fadhel Robby Nugroho</p>
+                                <p class="family-list-item">Lucky Yasha Ihwanullah</p>
+                                <p class="family-list-item font-bold text-pink-600 underline decoration-pink-300">Sherly Rosita Ningtyas (saya)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="w-full">
+                        <div class="photo-placeholder h-[615px] shadow-inner group">
+                            <img src="https://i.ibb.co.com/MxsjnRKX/Whats-App-Image-2026-01-21-at-4-44-10-AM.jpg" alt="Foto Keluarga" onerror="this.style.display='none'">
+                            <div class="text-center p-8">
+                                <div class="w-20 h-20 bg-white/60 rounded-full flex items-center justify-center mx-auto mb-6 border border-blue-300 shadow-sm transition-transform group-hover:scale-110">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" />
+                                    </svg>
+                                </div>
+                                <p class="font-serif-italic text-blue-600 text-3xl italic font-bold">Foto Keluarga</p>
+                                <p class="text-[10px] text-gray-500 uppercase tracking-[0.3em] mt-3 font-bold">Momen Kebersamaan Keluarga</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Karakter -->
+        <section class="mb-32">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-serif-italic mb-4">Karakter & Etos Kerja</h2>
+                <div class="w-24 h-1.5 bg-gradient-to-r from-blue-400 to-indigo-400 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="glass p-10 md:p-16 rounded-[3rem] shadow-2xl border-l-8 border-indigo-600 max-w-5xl mx-auto text-left">
+                <h3 class="text-2xl font-serif-italic mb-8 text-gray-900 italic">"Kepemimpinan yang Berintegritas & Bermutu"</h3>
+                <div class="text-xl md:text-2xl leading-relaxed text-gray-800 text-justify space-y-8 font-light">
+                    <p>
+                        Saya adalah pribadi yang memiliki karakter kepemimpinan yang <strong>profesional, bertanggung jawab, dan tegas</strong>, namun tetap mengutamakan mutu dalam setiap tindakan maupun perubahan. Saya percaya bahwa setiap tantangan adalah peluang, dan saya memiliki kemampuan untuk <strong>memecah masalah</strong> secara strategis demi mencapai kemajuan yang diharapkan.
+                    </p>
+                    <p>
+                        Memiliki ketertarikan yang mendalam pada dunia <strong>pemerintahan dan politik</strong>, saya senantiasa mengasah rasa empati terhadap lingkungan sekitar. Integritas adalah fondasi utama saya dalam bertindak, memastikan bahwa setiap keputusan memiliki dampak positif jangka panjang yang berkelanjutan.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Riwayat Pendidikan -->
+        <section id="education" class="mt-40 mb-32">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-serif-italic mb-4">Riwayat Pendidikan</h2>
+                <div class="w-24 h-1.5 bg-gradient-to-r from-blue-400 to-purple-400 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="max-w-4xl mx-auto space-y-8">
+                <div class="glass p-8 rounded-3xl flex flex-col md:flex-row gap-6 hover:shadow-2xl transition-all border-l-4 border-pink-600 text-left">
+                    <div class="md:w-1/4 font-bold text-pink-600">2023 - Sekarang</div>
+                    <div class="md:w-3/4">
+                        <h3 class="text-xl font-bold mb-1">SMA NEGERI 1 MAGETAN</h3>
+                        <p class="text-xs text-gray-600 font-medium">📍 Jl. Monginsidi No. 24, Kel. Selosari, Magetan</p>
+                    </div>
+                </div>
+                <div class="glass p-8 rounded-3xl flex flex-col md:flex-row gap-6 hover:shadow-2xl transition-all border-l-4 border-purple-500 text-left">
+                    <div class="md:w-1/4 font-bold text-purple-600">2020 - 2023</div>
+                    <div class="md:w-3/4">
+                        <h3 class="text-xl font-bold mb-1">SMP NEGERI 1 KAWEDANAN</h3>
+                        <p class="text-xs text-gray-500 font-medium">📍 Jalan A. Yani, Karangrejo, Kec. Kawedanan, Magetan</p>
+                    </div>
+                </div>
+                <div class="glass p-8 rounded-3xl flex flex-col md:flex-row gap-6 hover:shadow-2xl transition-all border-l-4 border-blue-500 text-left">
+                    <div class="md:w-1/4 font-bold text-blue-600">2014 - 2020</div>
+                    <div class="md:w-3/4">
+                        <h3 class="text-xl font-bold mb-1">SDIT BADRUSSALAM</h3>
+                        <p class="text-xs text-gray-500 font-medium">📍 Jalan Kalijaga No. 3, Desa Ngadirejo, Magetan</p>
+                    </div>
+                </div>
+                <div class="glass p-8 rounded-3xl flex flex-col md:flex-row gap-6 hover:shadow-2xl transition-all border-l-4 border-green-500 text-left">
+                    <div class="md:w-1/4 font-bold text-green-600">2012 - 2014</div>
+                    <div class="md:w-3/4">
+                        <h3 class="text-xl font-bold mb-1">TK PSM 2 KAWEDANAN</h3>
+                        <p class="text-xs text-gray-500 font-mediums">📍 Desa Ngadirejo, RT. 004, RW. 002, Kec. Kawedanan, Kab. Magetan, Jawa Timur</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Prestasi & Pencapaian -->
+        <section id="achievements" class="mt-40 mb-32">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-serif-italic mb-4">Prestasi & Pencapaian</h2>
+                <div class="w-24 h-1.5 bg-gradient-to-r from-yellow-500 to-orange-500 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="max-w-5xl mx-auto space-y-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-left">
+                    <div class="glass p-10 rounded-[6.2rem] shadow-2xl hover:bg-white/50 transition-colors border-t-4 border-yellow-500">
+                        <h2 class="text-2xl font-bold mb-4 flex items-center gap-2">🧬 Akademik</h2>
+                        <p class="text-gray-800 italic text-lg leading-relaxed text-justify">
+                            Aktif dalam berbagai perlombaan akademik untuk memperluas wawasan dan mencari pengalaman. Melalui berbagai kompetisi, saya senantiasa melatih pola pikir kritis dan kemandirian dalam memecahkan masalah kompleks. Tidak peduli dengan hasil akhir keberhasilan atau kegagalan, tetapi berani mencoba adalah prinsip hidup yang patut dikembangkan.
+                        </p>
+                    </div>
+                    <div class="glass p-10 rounded-[6.2rem] shadow-2xl hover:bg-white/50 transition-colors border-t-4 border-orange-500">
+                        <h3 class="text-2xl font-bold mb-4 flex items-center gap-2">🎭 Non-Akademik</h3>
+                        <p class="text-gray-800 italic text-lg leading-relaxed text-justify">
+                            Mengasah kemampuan retorika, berimajinasi dan berkspresi diri melalui seni tutur kata seperti puisi dan pidato, telah merubah soft skill <i>Public Speaking</i> pada diri saya menjadi lebih percaya diri. Menjuarai berbagai kompetisi seni tutur kata, telah menunjukkan siapa diri saya yang sebenarnya yang mampu mempengaruhi perasaan audiens lewat guratan bait sejati.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="glass p-20 md:p-12 rounded-[2.5rem] shadow-2xl border-l-8 border-indigo-600 text-left">
+                    <div class="flex flex-col lg:flex-row gap-10 items-center">
+                        <div class="lg:w-1/2">
+                            <h3 class="text-2xl font-bold mb-6 flex items-center gap-2">⚜️ Pengalaman Organisasi</h3>
+                            <p class="text-gray-800 leading-relaxed italic text-base text-justify">
+                                Kepemimpinan yang teruji sejak usia muda sebagai Ketua Organisasi Pramuka di SMP Negeri 1 Kawedanan. Bertanggung jawab mengoordinasi anggota dan menyusun program kerja bermutu. Di sini saya belajar bahwa kepemimpinan bukan soal jabatan, tapi soal pengaruh dan tanggung jawab.
+                            </p>
+                        </div>
+                        <div class="lg:w-1/2 w-full">
+                            <div class="photo-placeholder h-64 shadow-lg border-indigo-300">
+                                <img src="https://i.ibb.co.com/dwMbCTHP/Whats-App-Image-2026-01-21-at-2-51-05-AM.jpg" alt="Dokumentasi Organisasi" onerror="this.style.display='none'">
+                                <div class="text-center relative z-10 px-4">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-10">
+                    <div class="photo-placeholder h-[350px] shadow-xl">
+                        <img src="https://i.ibb.co.com/hFr4DRht/Whats-App-Image-2026-01-20-at-8-33-01-AM.jpg" alt="Prestasi 1" onerror="this.style.display='none'">
+                        <div class="text-center relative z-10">
+                                                   </div>
+                    </div>
+                    <div class="photo-placeholder h-[350px] shadow-xl">
+                        <img src="https://i.ibb.co.com/PsQHCqX8/Whats-App-Image-2026-01-20-at-9-40-59-AM.jpg" alt="Prestasi 2" onerror="this.style.display='none'">
+                        <div class="text-center relative z-10">
+                                                    </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Hobi (Favorit) -->
+        <section id="hobbies" class="mt-40 mb-32">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-serif-italic mb-4">Hal Favorit & Hobi</h2>
+                <div class="w-24 h-1.5 bg-gradient-to-r from-green-400 to-blue-400 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="max-w-6xl mx-auto space-y-20 text-left">
+                
+                <!-- Traveling & Fotografer -->
+                <div class="glass p-10 md:p-14 rounded-[3.5rem] shadow-xl border-t-4 border-yellow-300">
+                    <div class="flex flex-col lg:flex-row gap-12">
+                        <div class="lg:w-2/5 flex flex-col justify-center">
+                            <h3 class="font-bold text-3xl mb-6 italic">🌍 TRAVELING & PHOTOGRAPHY</h3>
+                            <!-- Teks diperbesar -->
+                            <p class="text-gray-800 text-xl leading-relaxed text-justify italic font-light">
+                                Saya sangat suka jalan-jalan menelusuri indahnya dunia, mengeksplorasi setiap sudut yang belum terjamah untuk menemukan inspirasi baru. Melalui hobi ini, saya mendokumentasikan setiap momen dengan sentuhan estetik, kemudian memproses editing-nya sedemikian rupa hingga menjadi sebuah karya visual yang bercerita.
+                            </p>
+                        </div>
+                        <div class="lg:w-6/8 grid grid-cols-1 md:grid-cols-2 gap-100 w-full">
+                            <!-- Foto diperbesar tingginya -->
+                            <div class="photo-placeholder h-85"><img src="https://i.ibb.co.com/dsn4zFTZ/Whats-App-Image-2026-01-21-at-6-09-49-AM.jpg" alt="Traveling 1" onerror="this.style.display='none'"></div>
+                            <div class="photo-placeholder h-85"><img src="https://i.ibb.co.com/gZFnvTt6/Whats-App-Image-2026-01-21-at-6-29-03-AM.jpg" alt="Traveling 2" onerror="this.style.display='none'"></div>
+                            <div class="photo-placeholder h-85"><img src="https://i.ibb.co.com/r2RMKx81/Whats-App-Image-2026-01-21-at-6-26-16-AM.jpg" alt="Photography 1" onerror="this.style.display='none'"></div>
+                            <div class="photo-placeholder h-85"><img src="https://i.ibb.co.com/LDkX1fX3/Whats-App-Image-2026-01-21-at-6-38-10-AM.jpg" alt="Photography 2" onerror="this.style.display='none'"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menggambar -->
+                <div class="glass p-10 md:p-14 rounded-[3.5rem] shadow-xl border-t-4 border-pink-300">
+                    <div class="flex flex-col lg:flex-row gap-12">
+                        <div class="lg:w-2/5 flex flex-col justify-center">
+                            <h3 class="font-bold text-3xl mb-6 italic">🎨 DRAWING & MAKING ART
+                            <p class="text-gray-800 text-xl leading-relaxed text-justify italic font-light">
+                                Seni adalah cara saya mengomunikasikan ide-ide abstrak menjadi bentuk yang bermakna. Bagi saya, setiap garis dan warna adalah refleksi dari visi strategis yang saya miliki. Menggambar membantu saya melatih detail, fokus, dan perspektif visual yang tajam.
+                            </p>
+                        </div>
+                        <div class="lg:w-5/5 grid grid-cols-1 md:grid-cols-2 gap-6 w-full">
+                            <div class="photo-placeholder h-72"><img src="https://i.ibb.co.com/whWQ5ZkC/Whats-App-Image-2026-01-21-at-6-59-04-AM.jpg" alt="Karya 1" onerror="this.style.display='none'"></div>
+                            <div class="photo-placeholder h-72"><img src="https://i.ibb.co.com/PqmXBGN/Whats-App-Image-2026-01-21-at-6-44-25-AM.jpg" alt="Karya 2" onerror="this.style.display='none'"></div>
+                            <div class="photo-placeholder h-72"><img src="https://i.ibb.co.com/m5Rt72tn/Whats-App-Image-2026-01-21-at-6-44-25-AM-1.jpg" alt="Karya 3" onerror="this.style.display='none'"></div>
+                            <div class="photo-placeholder h-72"><img src="https://i.ibb.co.com/5gN89hjM/Whats-App-Image-2026-01-20-at-8-44-01-AM.jpg" alt="Karya 4" onerror="this.style.display='none'"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menulis -->
+                <div class="glass p-10 md:p-14 rounded-[3.5rem] shadow-xl border-t-4 border-purple-300">
+                    <div class="flex flex-col lg:flex-row-reverse gap-12">
+                        <div class="lg:w-2/5 flex flex-col justify-center">
+                            <h3 class="font-bold text-3xl mb-6 italic">✍️ WRITING & IMAGINING</h3>
+                            <p class="text-gray-800 text-xl leading-relaxed text-justify italic font-light">
+                                Menyusun kata, merangkai rasa. Bagi saya, menulis adalah cara terbaik untuk bertualang tanpa harus melangkah. Beberapa tulisan ini adalah rekam jejak perjalanan saya dalam mengasah imajinasi dan menerjemahkan debar perasaan ke dalam baris-baris puisi. Setiap goresan adalah bukti proses saya belajar memahami hati melalui diksi.
+                            </p>
+                        </div>
+                        <div class="lg:w-4/5 grid grid-cols-1 md:grid-cols-2 gap-6 w-full">
+                            <div class="photo-placeholder h-72"><img src="https://i.ibb.co.com/r2rQKmJX/Whats-App-Image-2026-01-21-at-3-15-15-AM.jpg" alt="Writing 1" onerror="this.style.display='none'"></div>
+                            <div class="photo-placeholder h-72"><img src="https://i.ibb.co.com/F417f4Fs/Whats-App-Image-2026-01-21-at-3-15-15-AM-1.jpg" alt="Writing 2" onerror="this.style.display='none'"></div>
+                            <div class="photo-placeholder h-72"><img src="https://i.ibb.co.com/LdFZprCq/Whats-App-Image-2026-01-21-at-3-43-06-AM-1.jpg" alt="Writing 3" onerror="this.style.display='none'"></div>
+                            <div class="photo-placeholder h-72"><img src="https://i.ibb.co.com/zVX4kj79/Whats-App-Image-2026-01-21-at-3-46-55-AM.jpg" alt="Writing 4" onerror="this.style.display='none'"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HANDMADE CRAFTING -->
+                <div class="glass p-10 md:p-14 rounded-[3.5rem] shadow-xl border-t-4 border-blue-300">
+                    <div class="flex flex-col lg:flex-row gap-12">
+                        <div class="lg:w-2/5 flex flex-col justify-center">
+                            <h3 class="font-bold text-3xl mb-6 italic">🧶 HANDMADE CRAFTING </h3>
+                            <p class="text-gray-800 text-xl leading-relaxed text-justify italic font-light">
+                                Membuat sesuatu dengan tangan melatih ketelitian, kesabaran, dan kegigihan. Crafting bagi saya bukan sekadar hobi, melainkan bentuk apresiasi terhadap proses dan manajemen bahan baku untuk menjadi produk yang bernilai guna tinggi.
+                            </p>
+                        </div>
+                        <div class="lg:w-3/4 grid grid-cols-4 md:grid-cols-2 gap-3 w-full">
+                            <div class="photo-placeholder h-72"><img src="https://i.ibb.co.com/S2KkzLn/Whats-App-Image-2026-01-20-at-9-03-49-AM.jpg" alt="Craft 1" onerror="this.style.display='none'"></div>
+                            <div class="photo-placeholder h-72"><img src="https://i.ibb.co.com/6JGWs8qG/Whats-App-Image-2026-01-20-at-9-19-31-AM.jpg" alt="Craft 2" onerror="this.style.display='none'"></div>
+                            <div class="photo-placeholder h-72"><img src="https://i.ibb.co.com/jP7DMGwq/Whats-App-Image-2026-01-21-at-7-14-08-AM-1.jpg" alt="Craft 3" onerror="this.style.display='none'"></div>
+                            <div class="photo-placeholder h-72"><img src="https://i.ibb.co.com/2YHLLT1c/Whats-App-Image-2026-01-21-at-7-14-08-AM.jpg" alt="Craft 4" onerror="this.style.display='none'"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Olahraga -->
+                <div class="glass p-10 md:p-14 rounded-[3.5rem] shadow-xl border-t-4 border-green-300">
+                    <div class="flex flex-col lg:flex-row-reverse gap-12">
+                        <div class="lg:w-2/5 flex flex-col justify-center">
+                            <h3 class="font-bold text-3xl mb-6 italic">🏸 WORKING OUT</h3>
+                            <p class="text-gray-800 text-xl leading-relaxed text-justify italic font-light">
+                                Menjaga kebugaran adalah investasi bagi pikiran yang jernih. Olahraga melatih sportivitas, daya tahan, dan kerjasama tim. Seorang pemimpin yang kuat harus memiliki ketangguhan fisik dan mental yang seimbang untuk menghadapi segala tantangan.
+                            </p>
+                        </div>
+                        <div class="lg:w-3/5 grid grid-cols-1 md:grid-cols-2 gap-6 w-full">
+                             <div class="photo-placeholder h-72"><img src="https://i.ibb.co.com/WRqYgs4/Whats-App-Image-2026-01-20-at-9-03-59-AM.jpg" alt="foto-olahraga-di-lanud" alt="Sport 1" onerror="this.style.display='none'"></div>
+                            <div class="photo-placeholder h-72"><img src="https://i.ibb.co.com/fYCdZxnD/Whats-App-Image-2026-01-20-at-8-55-53-AM.jpg" alt="Sport 2" onerror="this.style.display='none'"></div>
+                            <div class="photo-placeholder h-72"><img src="https://i.ibb.co.com/8DRXnz0T/Whats-App-Image-2026-01-20-at-9-07-34-AM-1.jpg" alt="Sport 3" onerror="this.style.display='none'"></div>
+                            <div class="photo-placeholder h-72"><img src="https://i.ibb.co.com/B5Q4cn53/Whats-App-Image-2026-01-20-at-9-07-34-AM.jpg" alt="Sport 4" onerror="this.style.display='none'"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Motto Hidup -->
+        <section class="mt-52 mb-32 text-center">
+            <div class="max-w-4xl mx-auto glass p-16 rounded-[4rem] relative shadow-2xl overflow-hidden border-t-8 border-indigo-500">
+                <div class="absolute -top-10 -right-10 w-40 h-40 bg-pink-400/20 blur-3xl"></div>
+                <h4 class="text-[15px] font-black uppercase tracking-[0.5em] text-gray-500 mb-8">Filosofi Langkah</h4>
+                <blockquote class="text-3xl md:text-5xl font-serif-italic italic text-transparent bg-clip-text bg-gradient-to-r from-pink-600 to-indigo-700 leading-tight">
+                    "Terus berkembang menjadi lebih baik, karena setiap hari adalah kesempatan untuk menyempurnakan integritas dan kebermanfaatan diri."
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- Kontak & Kolaborasi -->
+        <section id="contact" class="mb-20">
+            <div class="glass p-16 rounded-[4rem] text-center shadow-2xl border-b-8 border-pink-400 relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-pink-500 via-purple-600 to-blue-600"></div>
+                <h2 class="text-4xl md:text-5xl font-serif-italic mb-6 italic">Terhubung & Berkolaborasi</h2>
+                <div class="max-w-2xl mx-auto mb-12">
+                    <p class="text-lg text-gray-800 leading-relaxed font-semibold text-justify">
+                        "Kerjasama besar berawal dari sinergi dan sapaan pertama yang hangat."
+                    </p>
+                    <p class="mt-4 text-gray-600 text-lg italic text-center font-big">
+                        Apakah Anda sedang mencari rekan diskusi untuk ide strategis, proyek kreatif, atau sekadar ingin bertukar perspektif mengenai masa depan? Saya sangat terbuka untuk berkolaborasi dan menciptakan sesuatu yang bermutu bersama Anda. Mari kita jalin komunikasi yang inspiratif sekarang juga!
+                    </p>
+                </div>
+                <div class="flex flex-wrap justify-center gap-6">
+                    <!-- Update Nomor WhatsApp -->
+                    <a href="https://wa.me/6282337931876" target="_blank" class="px-12 py-5 bg-gray-900 text-white rounded-full font-bold shadow-xl hover:scale-110 hover:bg-black transition-all flex items-center gap-3 italic">
+                        <span>Hubungi via WhatsApp (082337931876)</span>
+                    </a>
+                    <a href="https://instagram.com/rossitasshrlyy9_" target="_blank" class="px-12 py-5 bg-white border-2 border-pink-300 text-gray-900 rounded-full font-bold shadow-xl hover:scale-110 transition-all flex items-center gap-3 italic">
+                        <span>Ikuti di Instagram</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="py-16 text-center border-t border-white/20">
+        <p class="text-gray-600 text-[10px] font-bold tracking-[0.5em] uppercase">
+            Sherly Rosita Ningtyas • 2026
+        </p>
+    </footer>
+
+</body>
+</html>
